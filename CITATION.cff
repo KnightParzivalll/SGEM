@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "При использовании SGEM цитируйте эту версию программы и первоисточники использованных данных."
+title: "SGEM — Spatial Graph-based Expression Matching"
+type: software
+authors:
+  - given-names: "Игнат"
+    family-names: "Рябов"
+  - given-names: "Андрей"
+    family-names: "Белик"
+version: "0.1.0"
+license: Apache-2.0

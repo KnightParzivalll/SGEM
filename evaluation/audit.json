@@ -1,0 +1,85 @@
+{
+  "r20": {
+    "count": 2000,
+    "sources": 2000,
+    "references": 2000,
+    "unique_raster_pairs": 2000,
+    "invisible": [],
+    "mutations": {
+      "none": 1500,
+      "similar": 100,
+      "inline": 100,
+      "flip": 100,
+      "attach": 36,
+      "remove": 50,
+      "random": 64,
+      "sign": 50
+    },
+    "manifest": "d33119f97d0bb19020de85862e44cfd84efcc21ea834d61d8b7bf01b81ef9827"
+  },
+  "stress": {
+    "count": 1500,
+    "sources": 257,
+    "references": 257,
+    "unique_raster_pairs": 1500,
+    "invisible": [],
+    "mutations": {
+      ",>.": 86,
+      "i>j": 69,
+      "j>i": 51,
+      "+>-": 98,
+      "->+": 113,
+      ",>": 86,
+      "1>7": 61,
+      ".>,": 60,
+      "->": 99,
+      "+>": 88,
+      "7>1": 31,
+      "2>3": 54,
+      "x>y": 47,
+      "0>O": 51,
+      "=>+": 133,
+      "1>l": 83,
+      "2>5": 89,
+      "3>8": 23,
+      "a>d": 31,
+      "b>h": 18,
+      "k>h": 28,
+      "n>m": 28,
+      "p>q": 26,
+      "O>0": 8,
+      "v>u": 17,
+      "s>z": 7,
+      "r>v": 5,
+      "u>v": 4,
+      "t>f": 3,
+      "6>8": 1,
+      "4>9": 1,
+      "5>6": 1
+    },
+    "manifest": "7732461c5e5bb6ce66f4dd308a38c5e656f1bd5cc9acdf33183fed1b383a3091"
+  },
+  "holdout": {
+    "count": 500,
+    "sources": 500,
+    "references": 500,
+    "unique_raster_pairs": 500,
+    "invisible": [],
+    "mutations": {
+      "none": 375,
+      "inline": 25,
+      "remove": 12,
+      "flip": 25,
+      "attach": 9,
+      "sign": 13,
+      "similar": 25,
+      "random": 16
+    },
+    "manifest": "8a7626376ddf3b1cd9622f9feffee5ad3dfb0a3909bd5327b17bddb877b0d542"
+  },
+  "overlap": {
+    "cropped": 0,
+    "texts": 0,
+    "train": 0
+  }
+}

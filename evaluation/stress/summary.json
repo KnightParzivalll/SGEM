@@ -1,0 +1,52 @@
+{
+  "dataset": "stress",
+  "n": 1500,
+  "TP": 0,
+  "FN": 0,
+  "TN": 1477,
+  "FP": 23,
+  "recall": null,
+  "false_acceptance": 0.015333,
+  "precision": null,
+  "accuracy": null,
+  "f1": null,
+  "graph": 410,
+  "returned": 2,
+  "new_fp": 2,
+  "blocked": 150,
+  "unique_sources": 257,
+  "base": {
+    "n": 1500,
+    "TP": 0,
+    "FN": 0,
+    "TN": 1479,
+    "FP": 21,
+    "recall": null,
+    "false_acceptance": 0.014,
+    "precision": null,
+    "accuracy": null,
+    "f1": null,
+    "returned": 0,
+    "new_fp": 0
+  },
+  "paired": {
+    "control_0_candidate_0": 643,
+    "control_1_candidate_1": 21,
+    "control_1_candidate_0": 834,
+    "control_0_candidate_1": 2
+  },
+  "returned_by": {
+    "joint": 1,
+    "seg": 1
+  },
+  "review_original": {},
+  "errors": {
+    ",>.": 10,
+    "j>i": 1,
+    "0>O": 6,
+    ".>,": 3,
+    "->": 1,
+    "O>0": 1,
+    "n>m": 1
+  }
+}

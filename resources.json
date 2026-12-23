@@ -1,0 +1,76 @@
+{
+  "model": {
+    "name": "SGEM-MSN",
+    "repo": "KnightParzivalll/SGEM-MSN",
+    "revision": "364a7c6256cd437ee2b87ec8056a2d47017188f0",
+    "files": {
+      "LICENSE": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+      "NOTICE": "4f1637187b77f1a6f937edaff508b56a3342a3c544a7deda828929a8f945c41d",
+      "README.md": "edbcc9a368d58ebea9cf53ea50dd95264a4b1e329cb49ddced4248e5c4a5da8f",
+      "THIRD_PARTY_NOTICES.md": "cf0fba0e171774e805ecb0a95765ae42cb89ee76af9f949a95b06741016e9a42",
+      "SGEM-MSN.pt": "a365def4dd079ae5af98ba9e0996c1d30b0be31fcb53dbdf6407ded91988268b"
+    }
+  },
+  "r20": {
+    "name": "SGEM-2000-R20",
+    "repo": "KnightParzivalll/SGEM-2000-R20",
+    "revision": "082a97b6aad3fcb0aa1a14111d3fefbd25563722",
+    "files": {
+      "LICENSE": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+      "NOTICE": "59ab369b1a3533940fa0bcbca5ad5fa3f8331725bfb12a6b5ff62f1146285d26",
+      "README.md": "4479cd5add2150302b6e32e9ee92786d8b31e8e5d8d98e0eec390e7f70920beb",
+      "SOURCES.md": "5468db53678a2c0d3a4925188bf573cc38a9d8c5aa0c8cc440b842396c19a115",
+      "data/test.parquet": "3cdfdec21d046d9c4c5656804e388a31e6513bd83308bb81c75057d50d4f0feb",
+      "metadata/frozen.sha256": "250f34d42d58e5d165e6ff67ff6f54dd349aba4ad3eb6575714e8ee20509d240",
+      "metadata/manifest.json": "d33119f97d0bb19020de85862e44cfd84efcc21ea834d61d8b7bf01b81ef9827"
+    }
+  },
+  "holdout": {
+    "name": "SGEM-Holdout",
+    "repo": "KnightParzivalll/SGEM-Holdout",
+    "revision": "592ca285503cf45f4cf187b5f9192ff068133c69",
+    "files": {
+      "LICENSE": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+      "NOTICE": "4b908bd54eab2d06f70ec8dd41553042d80d5f4eab3a7f4cd5ee5ab14a3a0d32",
+      "README.md": "997c23be98ab208a26299f09f17335d2bb0b84f8b930698887c1501801b3ec35",
+      "SOURCES.md": "f2b8c5e24a5e338fe0fa1899369b0e779129a38e7070e574fdcca20cef3dd1de",
+      "data/test.parquet": "7cb72ca1f8aafdfb4b43922ee9c5bf3cc437563d8837e0cefacb4a955020e6cf",
+      "metadata/frozen.sha256": "4ee136d80d66fa3906ef14aba169d17e70fa7fa4814535a1b1cd16d3583ce65e",
+      "metadata/manifest.json": "8a7626376ddf3b1cd9622f9feffee5ad3dfb0a3909bd5327b17bddb877b0d542"
+    }
+  },
+  "stress": {
+    "name": "SGEM-Stress",
+    "repo": "KnightParzivalll/SGEM-Stress",
+    "revision": "2315c12ed3913e80de8e8ee679f74126b9197d9e",
+    "files": {
+      "LICENSE": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+      "NOTICE": "9b56e81a98493561f214f7a7bcc73a7de03534bb0d796634f362b35f762b3c96",
+      "README.md": "73bbe877cb47a4870534e185f06fe71906eaeac5a7e34a109134639777eec0ee",
+      "SOURCES.md": "ae08cb4fe08d111c6dcdc996e77fa0dc109cbac00dd0f81f5c6479a58c1e0fe8",
+      "data/test.parquet": "6751618ddcd4b5edbe597400c3b43f7584c5881b2d3080d9b58cb029a38e90e5",
+      "metadata/excluded.csv": "99e71ad1ef5bbe651704016e68d42a73c1befb2483e2c2f8933a0ccb528f22b8",
+      "metadata/frozen.sha256": "25e53f8612cc322ece160fc65dcb53ff7a6a84376146a478822c67b1fcc6d188",
+      "metadata/manifest.json": "7732461c5e5bb6ce66f4dd308a38c5e656f1bd5cc9acdf33183fed1b383a3091"
+    }
+  },
+  "components": {
+    "name": "SGEM-Components",
+    "repo": "KnightParzivalll/SGEM-Components",
+    "revision": "22677b528e58991dae8f0b4ce8b87759e5a25761",
+    "files": {
+      "Apache-2.0.txt": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+      "CC-BY-4.0.txt": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
+      "LICENSE": "16027eac94d9df5d2bcff5f70c30248066e6814f2efdd94a859c2584cca74e87",
+      "NOTICE": "b041a9041211334c45dcbbb32ce689fb0e88841bd83016d8f436286599c5f678",
+      "README.md": "bbe4573129b067b9db205a9f84a22c72b0007dcb27a0889be8ca995fb6c0b3b3",
+      "SOURCES.md": "cce4a8a955ff3bb08f65d0f299988ac0bb60d4ec2e702e7821d3ccc98e2ecb1d",
+      "data/blind.parquet": "0b6d18727d40e5e8b6d760825b8fe99aad0b458b8b617f48700bf4a318942e39",
+      "data/clean.parquet": "5c5251c97d910f11a254a4fb5cb99caaf6fed4a9491f92338878c6fe8b504268",
+      "data/test.parquet": "c3db6de938bb94d1f2063675fdb176b4433656cf591d7c938f6a337da888198c",
+      "data/train.parquet": "39d329e4e0639684e085f3d0e91f8bc337cafef534810edd3d696acfb1e477fb",
+      "data/val.parquet": "fe02ea4baa0f652ad98a63651d3315b4e13385088329c44bc8929c13ca5b7270",
+      "data/validation.parquet": "3bccb253355285969e2ba172a6c9e613a0a37924ac29e566f724d3f61f74bf48"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "dataset": "holdout",
+  "n": 500,
+  "TP": 252,
+  "FN": 123,
+  "TN": 119,
+  "FP": 6,
+  "recall": 0.672,
+  "false_acceptance": 0.048,
+  "precision": 0.976744,
+  "accuracy": 0.742,
+  "f1": 0.796209,
+  "graph": 371,
+  "returned": 24,
+  "new_fp": 0,
+  "blocked": 23,
+  "unique_sources": 500,
+  "base": {
+    "n": 500,
+    "TP": 228,
+    "FN": 147,
+    "TN": 119,
+    "FP": 6,
+    "recall": 0.608,
+    "false_acceptance": 0.048,
+    "precision": 0.974359,
+    "accuracy": 0.694,
+    "f1": 0.748768,
+    "returned": 0,
+    "new_fp": 0
+  },
+  "paired": {
+    "control_1_candidate_0": 80,
+    "control_0_candidate_0": 39,
+    "control_1_candidate_1": 6
+  },
+  "returned_by": {
+    "seg": 20,
+    "scale": 3,
+    "joint": 1
+  },
+  "review_original": {
+    "review_graph": 88,
+    "review_both": 12,
+    "review_structure": 3,
+    "review_glyph": 20
+  },
+  "errors": {
+    "similar": 3,
+    "inline": 3
+  }
+}

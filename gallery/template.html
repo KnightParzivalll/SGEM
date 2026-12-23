@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>SGEM · SGEM-2000 · R20</title>
+  <style>
+    /*__CSS__*/
+  </style>
+  <header>
+    <b class="brand"><i>∑</i> SGEM</b>
+    <nav>
+      <a href="index.html">R20</a><a href="holdout.html">Holdout</a
+      ><a href="stress.html">Stress</a>
+    </nav>
+    <span id="overview"></span>
+  </header>
+  <div class="layout">
+    <aside>
+      <h2>SGEM-2000 · R20</h2>
+      <input
+        type="search"
+        id="search"
+        placeholder="Поиск по ID или LaTeX"
+        aria-label="Поиск"
+      />
+      <select id="status" aria-label="Решение">
+        <option value="">Все решения</option>
+        <option value="accepted">Приняты</option>
+        <option value="review">Не приняты</option>
+        <option value="rescued">Приняты после повтора</option>
+        <option value="veto">Повтор отклонён</option>
+        <option value="graph">Нет совмещения</option>
+        <option value="glyph">Визуальная ошибка</option>
+        <option value="structure">Структурная ошибка</option>
+        <option value="shape">Смена пары</option>
+      </select>
+      <select id="outcome" aria-label="Соответствие разметке">
+        <option value="">Все исходы</option>
+      </select>
+      <details>
+        <summary>Ещё фильтры</summary>
+        <div class="two">
+          <select id="dataset" aria-label="Источник">
+            <option value="">Источник</option></select
+          ><select id="band" aria-label="Высота">
+            <option value="">Высота, px</option>
+          </select>
+        </div>
+        <select id="mutation" aria-label="Подмена">
+          <option value="">Тип изменения</option>
+        </select>
+      </details>
+      <div class="bar">
+        <span id="count"></span>
+        <div>
+          <button id="prev" title="Предыдущая страница">←</button>
+          <button id="next" title="Следующая страница">→</button>
+        </div>
+      </div>
+      <div id="list"></div>
+    </aside>
+    <main id="main" aria-live="polite"></main>
+  </div>
+  <script>
+    const DATA=/*__DATA__*/;
+    const folder=/*__DETAILS__*/;
+    /*__JS__*/
+  </script>
+</html>

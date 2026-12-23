@@ -1,0 +1,43 @@
+[project]
+name = "sgem"
+version = "0.1.0"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+description = "Spatial graph matching for rendered mathematical expressions"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "numpy>=2.2,<3",
+    "opencv-python-headless>=4.11,<5",
+    "pillow>=11,<13",
+    "pypdfium2>=4.30,<6",
+    "torch==2.14.0+cpu",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.uv]
+package = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["uv_build>=0.9,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+
+[project.scripts]
+sgem = "sgem.cli:main"

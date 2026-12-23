@@ -1,0 +1,30 @@
+{
+  "validation": {
+    "auc": 0.9999525233822343,
+    "tp": 112,
+    "fp": 0,
+    "positive": 119,
+    "negative": 177
+  },
+  "val": {
+    "auc": 0.994396490154066,
+    "tp": 483,
+    "fp": 9,
+    "positive": 495,
+    "negative": 495
+  },
+  "test": {
+    "auc": 0.9919191919191919,
+    "tp": 101,
+    "fp": 1,
+    "positive": 105,
+    "negative": 165
+  },
+  "blind": {
+    "auc": 0.9923457646046318,
+    "tp": 1429,
+    "fp": 29,
+    "positive": 1501,
+    "negative": 1501
+  }
+}
