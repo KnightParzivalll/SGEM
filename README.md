@@ -1,14 +1,21 @@
 # SGEM · Spatial Graph-based Expression Matching
 
+[![Тесты](https://github.com/KnightParzivalll/SGEM/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/KnightParzivalll/SGEM/actions/workflows/ci.yml)
+[![Сборка галереи](https://github.com/KnightParzivalll/SGEM/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/KnightParzivalll/SGEM/actions/workflows/pages.yml)
+
 SGEM сравнивает изображение математической формулы с кандидатом в виде PNG или LaTeX. Алгоритм сопоставляет компоненты двух пространственных графов. Сиамская сеть [SGEM-MSN](https://huggingface.co/KnightParzivalll/SGEM-MSN) оценивает визуальное сходство пар, а структурная проверка учитывает их расположение. SGEM принимает кандидата или направляет его на проверку. Математическую эквивалентность система не устанавливает.
 
-**Демонстрационная галерея** показывает, как SGEM сопоставляет компоненты и оценивает девять синтетических примеров. GitHub Actions собирает её для GitHub Pages. [Как открыть опубликованную галерею или собрать её локально](docs/performance.md#демонстрационная-галерея).
+**[Открыть демо-галерею](https://knightparzivalll.github.io/SGEM/)** · [Собрать локально](docs/performance.md#демонстрационная-галерея)
+
+На девяти синтетических примерах можно изучить соответствия компонентов, сравнить графы и увидеть различия между кандидатом и эталоном.
 
 ## Быстрый старт
 
-Выполняйте команды из корня репозитория. Нужен [uv](https://docs.astral.sh/uv/). Проект рассчитан на Python 3.12–3.14. Эталонные результаты получены на Linux x86-64 с CPU.
+Для установки нужен [uv](https://docs.astral.sh/uv/). Проект рассчитан на Python 3.12–3.14. Эталонные результаты получены на Linux x86-64 с CPU.
 
 ```sh
+git clone https://github.com/KnightParzivalll/SGEM.git
+cd SGEM
 uv sync --frozen
 uv run --frozen sgem download model
 ```
