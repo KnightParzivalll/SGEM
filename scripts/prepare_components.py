@@ -31,9 +31,16 @@ for name in sys.argv[3:]:
             src=t["src"].to_pylist(),
         )
     else:
+        metadata = {}
+        if name == "test":
+            metadata["group"] = [s.rsplit(":", 1)[0] for s in t["anchor"].to_pylist()]
+        if name == "blind":
+            metadata["group"] = [str(i) for i in t["id"].to_pylist()]
+            metadata["tokens"] = t["tokens"].to_pylist()
         np.savez(
             output / p.stem,
             x=np.stack([images("left"), images("right")], 1),
             y=np.array(t["y"].to_pylist(), bool),
+            **metadata,
         )
     print(p.stem, len(t), str(t["y"][:3].to_pylist())[:70])

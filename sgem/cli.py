@@ -19,6 +19,7 @@ def parser():
         ("setup", "Веса, Tectonic и по запросу наборы"),
         ("download", "Отдельный ресурс"),
         ("evaluate", "Полный прогон и сверка метрик"),
+        ("experiments", "Сравнение компонентов и проверка интервалов"),
         ("gallery", "Открываемые локально HTML-страницы"),
     ]:
         p = commands.add_parser(name, help=help_text)
@@ -43,6 +44,8 @@ def parser():
             p.add_argument("--steps", type=int, default=3000)
         elif name == "evaluate-model":
             continue
+        elif name == "experiments":
+            p.add_argument("suite", nargs="?", choices=["all", "visual", "legacy", "structure"], default="all")
         elif name == "setup":
             p.add_argument("--benchmarks", action="store_true")
             p.add_argument("--no-tectonic", action="store_true")
@@ -75,6 +78,10 @@ def run(args, root):
         from .training.workflow import run_components
 
         return run_components(args, resources)
+    if args.command == "experiments":
+        from .experiments import run_experiments
+
+        return run_experiments(args, resources)
     if args.command == "download":
         resources.ensure(args.resource)
         return
